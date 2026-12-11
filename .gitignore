@@ -1,0 +1,6 @@
+/_site/
+/__pycache__/
+*.joblib
+*.pkl
+/titanic_tree.dot
+/titanic_tree.png
