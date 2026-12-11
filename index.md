@@ -14,6 +14,8 @@
 
 从 [课程仓库](https://github.com/li331368859/machine-learning) 下载完整项目，在项目根目录运行课件示例。
 
+本项目涉及的库包括：
+
 ```bash
 python -m pip install numpy pandas scipy scikit-learn jieba joblib
 ```
